@@ -1,0 +1,51 @@
+﻿skill_id,skill_name,skill_category
+1,Python,Programming
+2,R,Programming
+3,JavaScript,Programming
+4,TypeScript,Programming
+5,Java,Programming
+6,C++,Programming
+7,C# / .NET,Programming
+8,Scala,Programming
+9,Go (Golang),Programming
+10,Bash / Linux,Programming
+11,SQL,Databases & SQL
+12,SQL Server,Databases & SQL
+13,PostgreSQL,Databases & SQL
+14,MySQL,Databases & SQL
+15,Oracle,Databases & SQL
+16,MongoDB,Databases & SQL
+17,Snowflake,Databases & SQL
+18,BigQuery,Databases & SQL
+19,Redshift,Databases & SQL
+20,NoSQL,Databases & SQL
+21,Excel,BI & Analytics
+22,Power BI,BI & Analytics
+23,Tableau,BI & Analytics
+24,Looker,BI & Analytics
+25,Google Sheets,BI & Analytics
+26,Matplotlib / Seaborn,BI & Analytics
+27,Pandas,Data & AI
+28,NumPy,Data & AI
+29,Scikit-learn,Data & AI
+30,Machine Learning,Data & AI
+31,Deep Learning,Data & AI
+32,PyTorch,Data & AI
+33,TensorFlow,Data & AI
+34,LLMs / GenAI,Data & AI
+35,NLP,Data & AI
+36,Statistics / A/B,Data & AI
+37,ETL / Pipelines,Data Engineering
+38,Data Warehousing,Data Engineering
+39,Apache Spark,Data Engineering
+40,Apache Airflow,Data Engineering
+41,dbt,Data Engineering
+42,Kafka,Data Engineering
+43,Databricks,Data Engineering
+44,AWS,Cloud & DevOps
+45,Azure,Cloud & DevOps
+46,GCP,Cloud & DevOps
+47,Docker,Cloud & DevOps
+48,Kubernetes,Cloud & DevOps
+49,Git / GitHub,Cloud & DevOps
+50,REST APIs / CI-CD,Cloud & DevOps

@@ -29,9 +29,9 @@ An end-to-end **Data Engineering & Data Analytics** pipeline that collects live 
 ## Project Structure
 - `data/raw/` — Raw unmodified extracted snapshots (gitignored)
 - `data/processed/` — Cleaned & normalized tables ready for SQL Server
-- `src/` — Python ETL scripts (`01_extract_jobs.py`, `02_transform_jobs.py`, `03_load_sqlserver.py`)
+- `src/` — Python extraction & SQL Server loading scripts (`01_extract_jobs.py`, `02_load_sqlserver.py`)
 - `sql/` — T-SQL DDL schema (`01_create_schema.sql`) & analytical queries (`02_analytical_queries.sql`)
-- `notebooks/` — Storytelling EDA Jupyter Notebook
+- `notebooks/` — Data Cleaning & 3NF Prep (`01_data_cleaning.ipynb`) + Storytelling EDA Notebook (`02_job_market_eda.ipynb`)
 - `dashboard/` — Excel & Power Query interactive dashboard
 - `assets/` — Visuals, ERD diagram, and presentation slides
 

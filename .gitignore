@@ -15,6 +15,9 @@ data/raw/*.csv
 Thumbs.db
 .vscode/
 
+# Personal Arabic study notes (kept local, not pushed to English GitHub repo)
+PROJECT_NOTES.md
+
 # Environment variables & secrets (NEVER push credentials!)
 .env
 *.secret
